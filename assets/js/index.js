@@ -1,15 +1,17 @@
-// 1
+// 2
 
-function task1(a, b) {
-  if (typeof a === typeof b) {
-    if (a > b) {
-      return a;
-    } else {
-      return b;
-    }
+function task2() {
+  let inNumber = Number(prompt("Введите число:"));
+  if (inNumber > 0) {
+    alert("Додатнє");
+  } else if (inNumber < 0) {
+    alert("Від'ємне");
+  } else if (inNumber === 0) {
+    alert("нуль");
   } else {
-    return null;
+    alert("не число");
   }
 }
-console.log(task1(2, 5));
+
+task2();
 
