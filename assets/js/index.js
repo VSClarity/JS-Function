@@ -1,17 +1,11 @@
-// 2
+// 3
 
-function task2() {
-  let inNumber = Number(prompt("Введите число:"));
-  if (inNumber > 0) {
-    alert("Додатнє");
-  } else if (inNumber < 0) {
-    alert("Від'ємне");
-  } else if (inNumber === 0) {
-    alert("нуль");
+function task3(number) {
+  if (100 % number === 0) {
+    return true;
   } else {
-    alert("не число");
+    return false;
   }
 }
 
-task2();
-
+console.log(task3(25));
