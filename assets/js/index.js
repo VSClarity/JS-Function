@@ -1,15 +1,16 @@
 // 1
 
-function task1(a, b) {
+// Написати функцію, яка приймає два значеня і повертає більше значення, якщо значення одного типу, в усіх інших випадках повертає null
+
+function getMaxSameType(a, b) {
   if (typeof a === typeof b) {
     if (a > b) {
       return a;
-    } else {
+    }
+    if (b > a) {
       return b;
     }
-  } else {
-    return null;
   }
+  return null;
 }
-console.log(task1(2, 5));
-
+console.log(getMaxSameType(2, 5));
