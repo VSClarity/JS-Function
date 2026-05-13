@@ -1,17 +1,16 @@
-// 2
+// 1
 
-function task2() {
-  let inNumber = Number(prompt("Введите число:"));
-  if (inNumber > 0) {
-    alert("Додатнє");
-  } else if (inNumber < 0) {
-    alert("Від'ємне");
-  } else if (inNumber === 0) {
-    alert("нуль");
-  } else {
-    alert("не число");
+// Написати функцію, яка приймає два значеня і повертає більше значення, якщо значення одного типу, в усіх інших випадках повертає null
+
+function getMaxSameType(a, b) {
+  if (typeof a === typeof b) {
+    if (a > b) {
+      return a;
+    }
+    if (b > a) {
+      return b;
+    }
   }
+  return null;
 }
-
-task2();
-
+console.log(getMaxSameType(2, 5));
